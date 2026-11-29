@@ -2,4 +2,5 @@
 
 Запуск такой же, как и был. Сделано, надеюсь, всё. За пару дней. Часов 6 активной разработки. ИИ, правда, не был использован - ума не приложу, к чему бы здесь ИИ.
 
-<img width="633" height="568" alt="счета за месяц" src="https://github.com/user-attachments/assets/98228a6e-ed73-43c4-88d5-6779caa24d85" />
+<img width="633" height="383" alt="счета за месяц" src="https://github.com/user-attachments/assets/47d9d364-832f-4ce1-9391-259516fdb8a7" />
+
